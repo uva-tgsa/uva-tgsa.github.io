@@ -26,6 +26,12 @@
     document.addEventListener('keydown', e => {if(e.key==='Escape' && nav.classList.contains('open')){closeMenu();menu.focus();}});
     function closeMenu(){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','開啟導覽選單');}
   }
+  // Keep old shared section links useful after moving to separate pages.
+  const oldPages = {checklist:'newcomer.html',guides:'guides.html',faq:'faq.html',about:'about.html',community:'community.html'};
+  if (document.body.classList.contains('cover-page') && oldPages[location.hash.slice(1)]) {
+    location.replace(oldPages[location.hash.slice(1)]);
+    return;
+  }
   const article = document.querySelector('#guide-article');
   if (article) {
     const id = new URLSearchParams(location.search).get('id');
@@ -38,11 +44,11 @@
     }
     document.title = `${guide.title}｜UVA TGSA 生活指南`;
     document.querySelector('meta[name="description"]').content = guide.summary;
-    article.innerHTML = `<div class="eyebrow">${guide.category}</div><h1>${guide.title}</h1><p class="article-intro">${guide.intro}</p><div class="article-meta">資訊整理更新：<time datetime="${data.updated}">${data.updated}</time> · 官方參考連結見文末</div>${guide.sections.map(s=>`<section class="article-section"><h2>${s.title}</h2><ul>${s.items.map(t=>`<li>${t}</li>`).join('')}</ul></section>`).join('')}<section class="article-sources"><h2>接著，查看官方資訊</h2>${guide.links.map(([title,url])=>`<a href="${url}" target="_blank" rel="noopener noreferrer">${title}（另開分頁）</a>`).join('')}<p>官方連結整理於 ${data.updated}；各頁可能包含不同學期資訊，請確認適用年度。</p></section><div class="article-end"><a href="index.html#guides">回到全部指南</a><a href="https://github.com/uva-tgsa/uva-tgsa.github.io/issues/new" target="_blank" rel="noopener noreferrer">回報或補充這篇資訊</a></div>`;
+    article.innerHTML = `<div class="eyebrow">${guide.category}</div><h1>${guide.title}</h1><p class="article-intro">${guide.intro}</p><div class="article-meta">資訊整理更新：<time datetime="${data.updated}">${data.updated}</time> · 官方參考連結見文末</div>${guide.sections.map(s=>`<section class="article-section"><h2>${s.title}</h2><ul>${s.items.map(t=>`<li>${t}</li>`).join('')}</ul></section>`).join('')}<section class="article-sources"><h2>接著，查看官方資訊</h2>${guide.links.map(([title,url])=>`<a href="${url}" target="_blank" rel="noopener noreferrer">${title}（另開分頁）</a>`).join('')}<p>官方連結整理於 ${data.updated}；各頁可能包含不同學期資訊，請確認適用年度。</p></section><div class="article-end"><a href="guides.html">回到全部指南</a><a href="https://github.com/uva-tgsa/uva-tgsa.github.io/issues/new" target="_blank" rel="noopener noreferrer">回報或補充這篇資訊</a></div>`;
     return;
   }
   const grid = document.querySelector('#guide-grid');
-  if (!grid) return;
+  if (grid) {
   let activeFilter = 'all';
   const search = document.querySelector('#guide-search');
   const normalize = s => s.normalize('NFKC').toLocaleLowerCase().trim();
@@ -61,6 +67,8 @@
   }));
   document.querySelector('#clear-search').addEventListener('click',()=>{search.value='';document.querySelector('[data-filter="all"]').click();search.focus();});
   renderGuides();
+  }
+  if (document.querySelector('#stage-panel')) {
   const storageKey='uva-tgsa-checklist-v1';
   const validIds=new Set(data.stages.flatMap(s=>s.tasks.map(t=>t[0])));
   let checked={};
@@ -85,5 +93,7 @@
   document.querySelector('#reset-checklist').addEventListener('click',()=>{if(!Object.keys(checked).length)return;if(!confirm('要清除這個瀏覽器中的新生清單勾選紀錄嗎？'))return;checked={};save();showStage(activeStage);progress();});
   showStage(0);progress();
   if(!storageAvailable)document.querySelector('#storage-status').textContent='此瀏覽器無法讀取勾選紀錄，仍可使用準備清單。';
-  document.querySelector('#faq-list').innerHTML=data.faqs.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
+  }
+  const faqList = document.querySelector('#faq-list');
+  if (faqList) faqList.innerHTML=data.faqs.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
 })();
