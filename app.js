@@ -38,11 +38,11 @@
     const guide = data.guides.find(g=>g.id===id);
     document.querySelector('#guide-nav').innerHTML = data.guides.map(g=>`<a href="guide.html?id=${g.id}" ${g.id===id?'aria-current="page"':''}>${g.title}</a>`).join('');
     if (!guide) {
-      document.title = '生活指南目錄｜UVA TGSA';
-      article.innerHTML = `<div class="eyebrow">UVA TGSA 生活指南</div><h1>${id?'找不到這篇指南':'從這裡開始探索'}</h1><p>請選擇你想了解的主題。</p><div class="resource-list">${data.guides.map(g=>`<a href="guide.html?id=${g.id}"><span><strong>${g.title}</strong><small>${g.summary}</small></span></a>`).join('')}</div>`;
+      document.title = '生活指南目錄｜UVA Taiwanese Graduate Students Association';
+      article.innerHTML = `<div class="eyebrow">UVA Taiwanese Graduate Students Association 生活指南</div><h1>${id?'找不到這篇指南':'從這裡開始探索'}</h1><p>請選擇你想了解的主題。</p><div class="resource-list">${data.guides.map(g=>`<a href="guide.html?id=${g.id}"><span><strong>${g.title}</strong><small>${g.summary}</small></span></a>`).join('')}</div>`;
       return;
     }
-    document.title = `${guide.title}｜UVA TGSA 生活指南`;
+    document.title = `${guide.title}｜UVA Taiwanese Graduate Students Association 生活指南`;
     document.querySelector('meta[name="description"]').content = guide.summary;
     article.innerHTML = `<div class="eyebrow">${guide.category}</div><h1>${guide.title}</h1><p class="article-intro">${guide.intro}</p><div class="article-meta">資訊整理更新：<time datetime="${data.updated}">${data.updated}</time> · 官方參考連結見文末</div>${guide.sections.map(s=>`<section class="article-section"><h2>${s.title}</h2><ul>${s.items.map(t=>`<li>${t}</li>`).join('')}</ul></section>`).join('')}<section class="article-sources"><h2>接著，查看官方資訊</h2>${guide.links.map(([title,url])=>`<a href="${url}" target="_blank" rel="noopener noreferrer">${title}（另開分頁）</a>`).join('')}<p>官方連結整理於 ${data.updated}；各頁可能包含不同學期資訊，請確認適用年度。</p></section><div class="article-end"><a href="guides.html">回到全部指南</a><a href="https://github.com/uva-tgsa/uva-tgsa.github.io/issues/new" target="_blank" rel="noopener noreferrer">回報或補充這篇資訊</a></div>`;
     return;

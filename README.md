@@ -1,4 +1,4 @@
-# UVA TGSA 台灣研究生學生會網站
+# UVA Taiwanese Graduate Students Association 台灣研究生學生會網站
 
 繁體中文的新生與 Charlottesville 生活指南，發布於 https://uva-tgsa.github.io/ 。
 
