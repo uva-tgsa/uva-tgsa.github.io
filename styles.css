@@ -9,4 +9,4 @@ body{min-height:100vh;display:flex;flex-direction:column}body>main{flex:1}.cover
 @media(max-width:760px){.brand .brand-full,.header .brand .brand-full,.footer .brand .brand-full{display:none}.brand .brand-short,.header .brand .brand-short{display:block;font-size:1.05rem;max-width:none}.footer .brand .brand-short{display:block;font-size:.95rem;max-width:none}.header .brand{flex-shrink:1}.header-inner{min-height:78px}.header .brand small{font-size:.7rem}.header .brand{gap:10px}}
 
 /* Keep the association group photo complete at every screen size. */
-.hero-art.hero-photo{border-radius:18px;padding-bottom:0;background:#f3f6f7}.hero-art.hero-photo>img{width:100%;height:auto;object-fit:contain;object-position:center}.hero-art.hero-photo .art-caption{position:static;display:block;padding:12px 18px;font-size:.75rem;letter-spacing:.03em;color:#536d79}
+.hero-art.hero-photo{border-radius:0;padding-bottom:0;background:#f3f6f7}.hero-art.hero-photo>img{width:100%;height:auto;object-fit:contain;object-position:center}.hero-art.hero-photo .art-caption{position:static;display:block;padding:12px 18px;font-size:.75rem;letter-spacing:.03em;color:#536d79}
