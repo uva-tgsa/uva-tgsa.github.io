@@ -1,3 +1,148 @@
 <!doctype html>
-<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="theme-color" content="#182f43"><title>生活指南｜UVA Taiwanese Graduate Students Association</title><meta name="description" content="搜尋住宿、交通、手機、銀行、健康與校園等八大生活指南。"><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css"><script defer src="content.js"></script><script defer src="app.js"></script></head>
-<body><a class="skip" href="#main">跳至主要內容</a><header class="header"><div class="wrap header-inner"><a class="brand" href="index.html" aria-label="UVA Taiwanese Graduate Students Association 首頁"><img src="assets/favicon.svg" width="42" height="42" alt=""><span><strong class="brand-full"><span class="brand-highlight">UVA</span> <span class="brand-highlight">T</span>aiwanese <span class="brand-highlight">G</span>raduate <span class="brand-highlight">S</span>tudents <span class="brand-highlight">A</span>ssociation</strong><strong class="brand-short">UVA TGSA</strong><small>台灣研究生學生會</small></span></a><button class="menu" aria-label="開啟導覽選單" aria-expanded="false" aria-controls="navigation">選單 ☰</button><nav id="navigation" aria-label="主要導覽"><a href="newcomer.html">新生準備</a><a href="guides.html" aria-current="page">生活指南</a><a href="faq.html">常見問題</a><a href="about.html">關於我們</a><a href="community.html" class="nav-cta">聯繫我們</a></nav></div></header><main id="main"><section class="guide-section" id="guides"><div class="section wrap interior-section"><div class="section-top"><div><div class="eyebrow">你的在地生活工具箱</div><h1 class="page-heading">生活指南</h1><p class="section-desc">從第一晚的住處，到第一學期的日常。</p></div><div class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><label class="sr-only" for="guide-search">搜尋生活指南</label><input id="guide-search" type="search" placeholder="試試「租屋」或「公車」"></div></div><div class="guide-filters" role="group" aria-label="指南分類"><button class="filter active" data-filter="all" aria-pressed="true">全部指南</button><button class="filter" data-filter="出發準備" aria-pressed="false">出發準備</button><button class="filter" data-filter="安頓生活" aria-pressed="false">安頓生活</button><button class="filter" data-filter="在地日常" aria-pressed="false">在地日常</button></div><p class="sr-only" id="search-status" role="status"></p><div class="guide-grid" id="guide-grid"></div><div id="empty-search" hidden><h3>暫時找不到符合的指南</h3><p>試試其他關鍵字，或查看全部指南。</p><button class="button secondary" id="clear-search">顯示全部指南</button></div></div></section><section class="section wrap official"><div class="official-heading"><div class="eyebrow">需要官方資訊時</div><h2>找對窗口，少走彎路。</h2><p>報到、規定與申請，從學校官方入口確認。</p></div><div class="resource-list"><a href="https://issp.virginia.edu/newly-admitted-students" target="_blank" rel="noopener noreferrer"><span><strong>國際學生 ISSP / ISO</strong><small>入學文件、國際新生報到與身分問題</small></span><span class="external">官方網站</span></a><a href="https://offgroundshousing.student.virginia.edu/" target="_blank" rel="noopener noreferrer"><span><strong>Off-Grounds Housing</strong><small>校外房源、室友與租屋資源</small></span><span class="external">官方入口</span></a><a href="https://parking.virginia.edu/" target="_blank" rel="noopener noreferrer"><span><strong>Parking & Transportation</strong><small>校園交通、公車與停車資訊</small></span><span class="external">官方網站</span></a><a href="https://www.studenthealth.virginia.edu/" target="_blank" rel="noopener noreferrer"><span><strong>Student Health & Wellness</strong><small>入學健康要求、保險與健康服務</small></span><span class="external">官方網站</span></a></div></section><noscript><p class="wrap">指南搜尋需要 JavaScript。你仍可使用本頁的學校官方資源連結。</p></noscript></main><footer class="footer"><div class="wrap footer-inner"><a class="brand" href="index.html"><img src="assets/favicon.svg" width="36" height="36" alt=""><span><strong class="brand-full"><span class="brand-highlight">UVA</span> <span class="brand-highlight">T</span>aiwanese <span class="brand-highlight">G</span>raduate <span class="brand-highlight">S</span>tudents <span class="brand-highlight">A</span>ssociation</strong><strong class="brand-short">UVA TGSA</strong><small>台灣研究生學生會</small></span></a><p>從台灣出發，在 UVA 相遇。</p><span>資訊整理更新：<time datetime="2026-11-30">2026.11.30</time></span></div></footer></body></html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#182f43" />
+    <title>生活指南｜UVA Taiwanese Graduate Students Association</title>
+    <meta name="description" content="搜尋住宿、交通、手機、銀行、健康與校園等八大生活指南。" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="content.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">跳至主要內容</a>
+    <header class="header">
+      <div class="wrap header-inner">
+        <a
+          class="brand"
+          href="index.html"
+          aria-label="UVA Taiwanese Graduate Students Association 首頁"
+        >
+          <img src="assets/favicon.svg" width="42" height="42" alt="" />
+          <span>
+            <strong class="brand-full"
+              ><span class="brand-highlight">UVA</span>
+              <span class="brand-highlight">T</span>aiwanese
+              <span class="brand-highlight">G</span>raduate
+              <span class="brand-highlight">S</span>tudents
+              <span class="brand-highlight">A</span>ssociation</strong
+            >
+            <strong class="brand-short">UVA TGSA</strong>
+            <small>台灣研究生學生會</small>
+          </span>
+        </a>
+        <button
+          class="menu"
+          aria-label="開啟導覽選單"
+          aria-expanded="false"
+          aria-controls="navigation"
+        >
+          選單 ☰
+        </button>
+        <nav id="navigation" aria-label="主要導覽">
+          <a href="newcomer.html">新生準備</a>
+          <a href="guides.html" aria-current="page">生活指南</a>
+          <a href="faq.html">常見問題</a>
+          <a href="about.html">關於我們</a>
+          <a href="community.html" class="nav-cta">聯繫我們</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="guide-section" id="guides">
+        <div class="section wrap interior-section">
+          <div class="section-top">
+            <div>
+              <div class="eyebrow">你的在地生活工具箱</div>
+              <h1 class="page-heading">生活指南</h1>
+              <p class="section-desc">從第一晚的住處，到第一學期的日常。</p>
+            </div>
+            <div class="search-box">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="10.5" cy="10.5" r="6.5" />
+                <path d="m16 16 5 5" /></svg
+              ><label class="sr-only" for="guide-search">搜尋生活指南</label
+              ><input id="guide-search" type="search" placeholder="試試「租屋」或「公車」" />
+            </div>
+          </div>
+          <div class="guide-filters" role="group" aria-label="指南分類">
+            <button class="filter active" data-filter="all" aria-pressed="true">全部指南</button
+            ><button class="filter" data-filter="出發準備" aria-pressed="false">出發準備</button
+            ><button class="filter" data-filter="安頓生活" aria-pressed="false">安頓生活</button
+            ><button class="filter" data-filter="在地日常" aria-pressed="false">在地日常</button>
+          </div>
+          <p class="sr-only" id="search-status" role="status"></p>
+          <div class="guide-grid" id="guide-grid"></div>
+          <div id="empty-search" hidden>
+            <h3>暫時找不到符合的指南</h3>
+            <p>試試其他關鍵字，或查看全部指南。</p>
+            <button class="button secondary" id="clear-search">顯示全部指南</button>
+          </div>
+        </div>
+      </section>
+      <section class="section wrap official">
+        <div class="official-heading">
+          <div class="eyebrow">需要官方資訊時</div>
+          <h2>找對窗口，少走彎路。</h2>
+          <p>報到、規定與申請，從學校官方入口確認。</p>
+        </div>
+        <div class="resource-list">
+          <a
+            href="https://issp.virginia.edu/newly-admitted-students"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><span
+              ><strong>國際學生 ISSP / ISO</strong
+              ><small>入學文件、國際新生報到與身分問題</small></span
+            ><span class="external">官方網站</span></a
+          ><a
+            href="https://offgroundshousing.student.virginia.edu/"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><span><strong>Off-Grounds Housing</strong><small>校外房源、室友與租屋資源</small></span
+            ><span class="external">官方入口</span></a
+          ><a href="https://parking.virginia.edu/" target="_blank" rel="noopener noreferrer"
+            ><span
+              ><strong>Parking & Transportation</strong
+              ><small>校園交通、公車與停車資訊</small></span
+            ><span class="external">官方網站</span></a
+          ><a
+            href="https://www.studenthealth.virginia.edu/"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><span
+              ><strong>Student Health & Wellness</strong
+              ><small>入學健康要求、保險與健康服務</small></span
+            ><span class="external">官方網站</span></a
+          >
+        </div>
+      </section>
+      <noscript
+        ><p class="wrap">指南搜尋需要 JavaScript。你仍可使用本頁的學校官方資源連結。</p></noscript
+      >
+    </main>
+    <footer class="footer">
+      <div class="wrap footer-inner">
+        <a class="brand" href="index.html">
+          <img src="assets/favicon.svg" width="36" height="36" alt="" />
+          <span>
+            <strong class="brand-full"
+              ><span class="brand-highlight">UVA</span>
+              <span class="brand-highlight">T</span>aiwanese
+              <span class="brand-highlight">G</span>raduate
+              <span class="brand-highlight">S</span>tudents
+              <span class="brand-highlight">A</span>ssociation</strong
+            >
+            <strong class="brand-short">UVA TGSA</strong>
+            <small>台灣研究生學生會</small>
+          </span>
+        </a>
+        <p>從台灣出發，在 UVA 相遇。</p>
+        <span>資訊整理更新：<time datetime="2026-11-30">2026.11.30</time></span>
+      </div>
+    </footer>
+  </body>
+</html>
