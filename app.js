@@ -44,7 +44,6 @@
     guides: 'guides.html',
     faq: 'faq.html',
     about: 'about.html',
-    community: 'community.html',
   };
   if (document.body.classList.contains('cover-page') && oldPages[location.hash.slice(1)]) {
     location.replace(oldPages[location.hash.slice(1)]);
