@@ -87,7 +87,7 @@ window.TGSA = {
       intro: '規劃住處到系館的通勤路線，並確認平日、夜間與週末的公車班次。',
       sections: [
         {
-          title: '步行與大眾運輸',
+          title: '大眾運輸',
           items: [
             '校園交通先看 UVA Parking and Transportation，使用其即時公車資訊查看到站狀況。',
             '查清楚住處附近的站點、行車方向、末班時間與週末服務。',
