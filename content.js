@@ -1,6 +1,6 @@
 /* 網站內容集中於此。編輯後重新整理即可，不需要安裝套件。 */
 window.TGSA = {
-  updated: '2026-11-30',
+  updated: '2026-12-09',
   guides: [
     {
       id: 'arrival',
@@ -8,35 +8,73 @@ window.TGSA = {
       category: '出發準備',
       title: '出發與抵達',
       summary: '機場選擇、抵達交通、住宿與入境文件準備。',
-      intro: '訂票時請一併確認抵達時間、當晚住宿，以及機場到住處的交通安排。',
+      intro: '先確認 I-20 上的開始日，再安排航班、抵達當晚住宿與機場到住處的交通。',
       sections: [
         {
-          title: '航班、交通與住宿安排',
+          title: '抵美日期與轉機時間',
           items: [
-            '比較飛抵 Charlottesville（CHO）、Washington Dulles（IAD）或 Richmond（RIC）的完整行程，連同轉機、行李與接駁一起評估。',
-            '先確認落地當天能否領鑰匙；若無法入住，預訂短期住宿。',
-            '接駁服務可能有學期與日期限制。出發前到 UVA 官方頁面確認當期方案，不要預設一定有接機。',
+            '以 F-1 身分首次入境的新生，最早可於 I-20 所列 Program Start Date 前 30 天抵美；不是一律以學校開學日往前算一個月。在學生返美請另查適用規定。',
+            '國際線入境後再轉美國國內線，例如在 IAD 入境後轉 CHO，建議預留至少 3 小時。這是行程規劃建議，仍需考慮入境排隊、航班延誤及航空公司的轉機要求。',
+            '通常須在美國第一個入境機場領取託運行李，通過海關後再交回航空公司託運，並重新安檢；已在境外預先通關等情況依航空公司與機場指示辦理。',
+            '確認抵達當天能否領鑰匙及入住；若無法入住，先預訂短期住宿。',
           ],
         },
         {
-          title: '隨身文件與聯絡資料',
+          title: 'Charlottesville Albemarle Airport（CHO）',
           items: [
-            '依照 ISO 提供的清單，準備護照、簽證與適用的入學／身分文件，重要文件保留電子備份。',
-            '保存住宿地址、房東聯絡方式與交通預訂資料，另外下載離線版本。',
-            '事先安排抵達後可用的網路，並確認手機能否使用當地 SIM 或 eSIM。',
+            'CHO 距離 Charlottesville 較近，可比較轉機至 CHO 與飛到 IAD／RIC 後搭車的總時間與費用。',
+            '機場可使用計程車、Uber 或 Lyft。同學分享的叫車經驗約為 US$20–25，僅供初步估算；實際金額依目的地、時段、車型及需求變動，以叫車 App 報價為準。',
+            '29 North CONNECT 是 Jaunt 的通勤路線，現行站表未列 CHO 機場站，不要將「29N」當成機場直達公車。MicroCAT 可查詢 US-29 區域的預約接送，是否涵蓋上下車點及費用請於 App 確認。',
+          ],
+        },
+        {
+          title: 'Washington Dulles（IAD）與 Richmond（RIC）',
+          items: [
+            'IAD 到 UVA 開車約 2 小時以上，視路況而定；若安排朋友接送或租車，請把入境與領行李時間算進去。',
+            'Virginia Breeze 提供 IAD／RIC 與 Charlottesville 之間的路線。請先查看搭乘方向、日期、上下車站與班次，確認航班抵達後來得及搭乘，再購票。',
+            'UVA Student Council Airbus 會配合學期或假期，在特定日期提供 UVA 與 IAD／RIC 之間的交通；需查閱當期公告並預先購票，不是每日機場接駁。',
+          ],
+        },
+        {
+          title: '入境時隨身攜帶的文件',
+          items: [
+            '有效護照、有效 F-1 簽證、列印並簽名的 UVA I-20，以及 SEVIS I-901 費用收據影本。正本與必要紙本放在隨身行李，不要放入託運行李。',
+            '護照、簽證及 I-20 另留影本與電子備份；錄取信與財力證明可一併備查。',
+            '保存住宿地址、房東聯絡方式與交通預訂資料，並下載離線版本。出發前確認抵達當天可使用的手機網路。',
+          ],
+        },
+        {
+          title: '依報到或個人需求準備的資料',
+          items: [
+            '中英文畢業證書、各學歷成績單與托福成績單：先確認學校或系所是否要求最高學歷正本、其他學歷影本、正式成績單或英文版本，不要將這些一律視為入境必備文件。',
+            '證件用大頭照可依後續申辦需求準備數張，尺寸以辦理單位要求為準。',
+            '身分證、健保卡與台灣駕照影本可作個人備份；需要在美處理台灣線上業務者，可依需求準備自然人憑證。',
+            '如預計開車，可依需求準備國際駕照與台灣駕照，並向 Virginia DMV 確認適用證件與規定。',
           ],
         },
         {
           title: '抵達後待辦事項',
           items: [
-            '先確認入住與基本生活用品，再依 ISO 指示辦理 immigration check-in。',
+            '依 ISO 指示完成 immigration check-in，並確認入境紀錄 I-94 上的身分資料。',
             '到學校系統更新聯絡資料，確認系所與國際新生說明會安排。',
           ],
         },
       ],
       links: [
-        ['UVA 行前與抵達資訊', 'https://issp.virginia.edu/plan-your-arrival'],
-        ['國際新生官方入口', 'https://issp.virginia.edu/newly-admitted-students'],
+        ['UVA 首次入境日期與文件', 'https://issp.virginia.edu/entering-us-f-1-or-j-1-status'],
+        ['UVA 機場到校交通', 'https://issp.virginia.edu/transportation-grounds'],
+        ['CHO 機場交通', 'https://gocho.com/to-from/transportation/'],
+        ['IAD 入境與海關流程', 'https://www.flydulles.com/Customs'],
+        [
+          'Virginia Breeze：IAD → Charlottesville',
+          'https://virginiabreeze.drpt.virginia.gov/routes/dulles-airport/charlottesville/',
+        ],
+        [
+          'Virginia Breeze：RIC → Charlottesville',
+          'https://virginiabreeze.drpt.virginia.gov/routes/richmond-international-airport/charlottesville/',
+        ],
+        ['UVA Student Council Airbus', 'https://www.uvastudco.com/airbus'],
+        ['MicroCAT 服務範圍', 'https://www.charlottesville.gov/1806/MicroCAT'],
         ['報到與新生說明會', 'https://issp.virginia.edu/check-and-orientation'],
       ],
     },
@@ -49,11 +87,40 @@ window.TGSA = {
       intro: '找房子時，除了月租，也要一起考慮到系館的通勤、生活採買，以及整個租期的總支出。',
       sections: [
         {
-          title: '地點、通勤與生活機能',
+          title: '校內住宿（On Grounds）',
           items: [
-            '以實際上課或研究的系館為起點，查看步行、公車與開車的路線。',
-            '確認附近是否容易買菜，晚上和週末是否有可行的交通方式。',
-            '用 UVA Off-Grounds Housing 平台查詢房源與室友；刊登於平台不等於學校替房東或房屋背書。',
+            'UVA Housing & Residence Life 的研究生住宿頁面目前列出 Copeley Hill Apartments、Faulkner Drive Rooms 與 The Range；申請資格、房型與空位依當期公告。',
+            '校內研究生住宿有附家具與不附家具的選項，單身研究生共住的公寓通常已附家具；仍需確認實際房型、設備與入住日期。',
+            '校內住宿名額有限，不保證分配到房間；可同時了解校外選項，但簽約前先確認取消條件，避免重複承擔租約。',
+          ],
+        },
+        {
+          title: '校外住宿（Off Grounds）與區域比較',
+          items: [
+            '可使用 UVA Off-Grounds Housing 平台查詢房源、轉租與室友。平台刊登不代表學校替房東、房屋或管理品質背書。',
+            'Barracks Road／North Grounds：有超市與購物資源，鄰近 Darden 與 Law School；其他系所請依實際上課或研究地點比較通勤。',
+            'The Corner／Rugby Road：靠近 Central Grounds 與餐飲商店。部分街道有較多夜生活，選屋時請確認夜間噪音與實際步行距離。',
+            'Hospital／JPA／West Main：可依系館、UVA 醫院與火車站的位置比較。附近有餐飲選擇，價格請按實際菜單評估，不宜以整區概括。',
+            'UTS 與 CAT 目前免車資，但班次、候車與延誤會影響通勤。簽約前確認平日、晚上及週末路線，並預留緩衝時間。',
+          ],
+        },
+        {
+          title: '可查詢的公寓與管理公司',
+          items: [
+            'Ivy Garden、Eagles Landing 與 MSC 的房源可作為查屋起點；MSC 是管理公司，旗下有多個社區，需分別比較位置、房型與費用。',
+            'Graduate Centre 位於 Barracks Road／North Grounds 附近，官網目前標示僅接受全職學生；家具配置與租期請另向管理方確認。',
+            'Grandmarc at The Corner、The Flats at West Village、Yugo Crestline 與 Lark on Main 提供附家具房源，可依位置、房型及公共設施比較。',
+            'The Pavilion at North Grounds 有附家具選項，但數量有限且配置依房型而異；Eagles Landing 也有附家具選項，不宜只按公寓名稱判定是否附家具。',
+            '以上是查屋例子，並非完整名單或住宿推薦；空位、租金、設備與管理情況請向各社區及現任住戶確認。',
+          ],
+        },
+        {
+          title: '家具、租期與短期需求',
+          items: [
+            '房源分為 furnished（附家具）與 unfurnished（未附家具）。簽約前確認床、床墊、書桌、沙發及照明等設備是否包含，是否另收家具費。',
+            '附家具不代表可短租，許多學生公寓採一年左右的租約。短期學生應另問最短租期、轉租與提前解約條件。',
+            '可透過 TGSA Facebook 社團及租屋、二手交易社群尋找室友或家具；取貨前確認尺寸、狀況、運送方式與付款安排。',
+            '詢問維修回報方式、管理方回覆流程、公共設施使用與額外費用，並向現任住戶了解經驗。',
           ],
         },
         {
@@ -74,8 +141,22 @@ window.TGSA = {
         },
       ],
       links: [
+        ['UVA 研究生校內住宿選項', 'https://housing.virginia.edu/graduate-students'],
+        ['UVA 研究生住宿 FAQ', 'https://housing.virginia.edu/grad-faq'],
         ['UVA 校外租屋與室友平台', 'https://offgroundshousing.student.virginia.edu/'],
-        ['UVA Housing & Residence Life', 'https://housing.virginia.edu/'],
+        ['Ivy Garden', 'https://www.ivygarden.com/ivy-garden-charlottesville-va/'],
+        ['Eagles Landing', 'https://www.renteagleslanding.com/floorplans'],
+        ['MSC 房源', 'https://www.livewithmsc.com/'],
+        ['Graduate Centre', 'https://www.graduatecentrecville.com/'],
+        ['Grandmarc at The Corner', 'https://www.grandmarcuva.com/leasing/'],
+        ['The Pavilion at North Grounds', 'https://www.pavilionatnorthgrounds.com/leasing/'],
+        ['The Flats at West Village', 'https://flatsatwestvillage.com/faqs/'],
+        [
+          'Yugo Crestline',
+          'https://yugo.com/en-us/global/united-states-of-america/charlottesville-va/crestline',
+        ],
+        ['Lark on Main', 'https://larkonmain.com/faqs/'],
+        ['TGSA Facebook 社團', 'https://www.facebook.com/groups/112326065453314'],
       ],
     },
     {
@@ -87,11 +168,28 @@ window.TGSA = {
       intro: '規劃住處到系館的通勤路線，並確認平日、夜間與週末的公車班次。',
       sections: [
         {
-          title: '大眾運輸',
+          title: '免費公車：CAT 與 UTS',
           items: [
-            '校園交通先看 UVA Parking and Transportation，使用其即時公車資訊查看到站狀況。',
-            '查清楚住處附近的站點、行車方向、末班時間與週末服務。',
-            '第一次去系館時預留時間，實際走過站牌到教室或實驗室的路。',
+            'Charlottesville Area Transit（CAT）是市區公車，目前免車資，可使用 ETA SPOT／SPOT App 查詢班次與到站資訊。',
+            'University Transit Service（UTS）是 UVA 校車，目前免車資，使用 TransLoc App 查看路線與即時車輛位置。',
+            '班次可能因學期、假期、天候或活動調整，也可能延誤。上課通勤請預留候車與轉乘時間；重要行程另準備替代交通。',
+            'Jaunt 的 29 North CONNECT 是 US-29 走廊通勤服務，可用 TransLoc 查看資訊；現行站表未列 CHO 機場站，機場接駁需另行安排。',
+          ],
+        },
+        {
+          title: '夜間與預約接送',
+          items: [
+            'UVA Ride（原 UTS OnDemand）提供校園周邊夜間預約接送，透過 TransLoc App 預約。使用固定上下車點，服務時段與可搭配的站點依官方公告。',
+            'MicroCAT 是 US-29／Pantops 指定區域的預約共乘服務，請用 MicroCAT App 確認服務範圍、可用上下車點與費用，不代表可直接搭到所有 UVA 系館。',
+            'Uber 與 Lyft 可作為叫車選項，費用依時間、路線與需求變動，預約前先看報價。',
+          ],
+        },
+        {
+          title: '自行車與共享車輛',
+          items: [
+            '自行車可作為短程通勤選項，先確認坡度、路線、自行車停放點及雨天替代交通。',
+            'Veo 提供共享電動自行車與滑板車；使用 App 查看可用車輛、費率、服務範圍與停放規定，並遵守校園規則。',
+            'Charlottesville Community Bikes 提供整修後的二手自行車，庫存、尺寸與價格以店家當期資訊為準。',
           ],
         },
         {
@@ -104,7 +202,18 @@ window.TGSA = {
         },
       ],
       links: [
-        ['UVA 交通與即時公車入口', 'https://parking.virginia.edu/'],
+        ['CAT 路線、時刻與 SPOT', 'https://www.charlottesville.gov/481/CAT-Schedules-Maps'],
+        ['CAT 車資資訊', 'https://www.charlottesville.gov/539/Fare-Options'],
+        ['UTS 路線與 TransLoc', 'https://parking.virginia.edu/transitroutes'],
+        ['UVA Ride 夜間接送', 'https://parking.virginia.edu/uvaride'],
+        [
+          '29 North CONNECT 路線',
+          'https://ridejaunt.org/connect/29-north-connect-service-schedule/',
+        ],
+        ['MicroCAT', 'https://www.charlottesville.gov/1806/MicroCAT'],
+        ['UVA 自行車與共享車輛規定', 'https://parking.virginia.edu/micromobility'],
+        ['Veo', 'https://www.veoride.com/zh/'],
+        ['Community Bikes 二手自行車', 'https://www.charlottesvillecommunitybikes.org/adult-bikes'],
         ['學生停車規定', 'https://parking.virginia.edu/student-parking'],
         ['Virginia DMV', 'https://www.dmv.virginia.gov/'],
       ],
@@ -127,6 +236,15 @@ window.TGSA = {
           ],
         },
         {
+          title: '電信業者與 eSIM 選項',
+          items: [
+            '可比較 Verizon、AT&T、T-Mobile 與 Mint Mobile 的方案，依住處與系館訊號、月費、流量及合約條件選擇。',
+            'Mint Mobile 支援相容且解鎖手機的 eSIM。可以出發前先選購，但不要預設在台灣就能完成啟用；官方條款要求先在美國本土網路啟用，並有購買後的啟用期限。',
+            'Xfinity Mobile 需符合 Xfinity Internet 客戶等資格條件，申辦前先確認住處網路服務與帳戶資格。',
+            '抵達當天若尚未完成美國門號啟用，可事先安排短期上網方案或漫遊，確保能聯絡接送、房東及查詢路線。',
+          ],
+        },
+        {
           title: '長期電信方案比較',
           items: [
             '比較住處、系館的訊號，月費、流量、降速條件、稅費與合約限制。',
@@ -136,8 +254,16 @@ window.TGSA = {
         },
       ],
       links: [
+        ['Verizon 方案', 'https://www.verizon.com/plans/unlimited/'],
+        ['AT&T 方案', 'https://www.att.com/plans/wireless/'],
+        ['T-Mobile 方案', 'https://www.t-mobile.com/cell-phone-plans'],
+        ['Mint Mobile eSIM', 'https://www.mintmobile.com/esim/'],
+        ['Mint Mobile 啟用與方案條款', 'https://www.mintmobile.com/plan-terms-and-conditions/'],
+        [
+          'Xfinity Mobile 申辦資格',
+          'https://www.xfinity.com/support/articles/xfinity-mobile-eligibility',
+        ],
         ['UVA ITS 資訊服務', 'https://its.virginia.edu/'],
-        ['UVA 行前生活資訊', 'https://issp.virginia.edu/plan-your-arrival'],
       ],
     },
     {
@@ -149,11 +275,30 @@ window.TGSA = {
       intro: '開戶需求依銀行與身分而異，前往分行前請確認所需文件與預約方式。',
       sections: [
         {
-          title: '開戶文件與帳戶費用',
+          title: '帳戶與卡片類型',
           items: [
-            '向銀行確認適用的身分文件、地址證明、學生證明與稅務資料需求。',
-            '比較月費、免月費條件、最低餘額、提款與跨國匯款費用。',
-            '如果尚未取得 SSN，直接詢問銀行是否可用其他資料辦理，不要假設每間分行規定相同。',
+            'Checking account 是日常收付款帳戶，常用於收薪資、繳房租與刷卡付款。',
+            'Debit card 是金融卡，消費金額直接扣除連結帳戶的餘額，與信用卡不同。',
+            'Savings account 是儲蓄帳戶，通常計息；請比較利率、月費與提款或轉帳條件。',
+            'Credit card 須另行申請及審核，可在開戶預約時一併詢問，並不代表一定核准。',
+          ],
+        },
+        {
+          title: 'Bank of America 開戶準備',
+          items: [
+            'Bank of America（BoA）可接受沒有 SSN 的申請人辦理存款帳戶，但仍需符合身分、住址與適用的稅務資料要求；請先向分行確認文件清單。',
+            '準備有效護照、銀行接受的第二證件，以及台灣與美國住址資料；I-20 與在學資料也可備妥，供銀行要求時提供。只有護照與 I-20 不一定足夠。',
+            '建議先到銀行官網預約，確認所需證件、地址資料及開戶金額；若也想申請信用卡，可於預約時詢問能否一起辦理。',
+            '其他銀行的文件與 SSN 要求可能不同，請分別查詢，不要直接套用 BoA 的規定。',
+          ],
+        },
+        {
+          title: '月費與免月費條件',
+          items: [
+            '免月費規則依帳戶產品而異，並非所有 checking 或 savings 都適用同一門檻。',
+            '以 BoA Advantage Plus Banking 為例，整個帳單週期維持最低每日餘額至少 US$1,500，是其中一種免月費方式；另有合格 direct deposit 等條件。',
+            'BoA Advantage Savings 的其中一種免月費方式是維持最低每日餘額至少 US$500；新戶、年齡或其他帳戶關係也可能符合豁免條件。',
+            '開戶前查看最新官方費用表，確認適用的月費、豁免條件、提款及跨國匯款費用，不只看帳戶當天餘額。',
           ],
         },
         {
@@ -165,7 +310,25 @@ window.TGSA = {
           ],
         },
       ],
-      links: [['UVA 行前資訊：銀行與付款入口', 'https://issp.virginia.edu/plan-your-arrival']],
+      links: [
+        [
+          'BoA 國際學生開戶文件與預約',
+          'https://info.bankofamerica.com/en/international/student-bank-account',
+        ],
+        [
+          'BoA 無 SSN 申請與文件說明',
+          'https://info.bankofamerica.com/en/international/professional-bank-account',
+        ],
+        [
+          'BoA 官方存款帳戶費用表',
+          'https://www.bankofamerica.com/salesservices/deposits/resources/personal-schedule-fees/?articleID=9',
+        ],
+        [
+          'BoA Advantage Savings',
+          'https://www.bankofamerica.com/deposits/savings/savings-accounts/',
+        ],
+        ['BoA 信用卡申請 FAQ', 'https://www.bankofamerica.com/credit-cards/credit-card-apply-faq/'],
+      ],
     },
     {
       id: 'daily',
@@ -189,6 +352,7 @@ window.TGSA = {
             '在地圖上標出住處附近的超市、藥局、洗衣設施與公車站。',
             '採買時一起比較價格、交通與可攜帶的份量，避免一次買太多。',
             '二手交易先確認實物、尺寸、取貨方式與狀況；不公開自己的身分文件或付款驗證碼。',
+            '可透過 TGSA Facebook 社團及二手交易社群尋找家具，先確認實物、尺寸與搬運安排。',
           ],
         },
         {
@@ -198,8 +362,20 @@ window.TGSA = {
             '想找同伴吃飯、買菜或探索附近，可以先從系所同學與認識的台灣同學建立聯繫。',
           ],
         },
+        {
+          title: 'West Main 周邊餐飲',
+          items: [
+            '醫院與火車站周邊的 West Main Street 有 Q Noodles、Asian Express、DOMA Korean Kitchen 等餐廳，可作為查找餐飲的起點。',
+            '價格、菜單與營業時間以店家當期資訊為準；租屋時也可一起比較走路、搭車及日常買菜是否方便。',
+          ],
+        },
       ],
-      links: [['UVA 與 Charlottesville 介紹', 'https://www.virginia.edu/visit-uva/']],
+      links: [
+        ['UVA 與 Charlottesville 介紹', 'https://www.virginia.edu/visit-uva/'],
+        ['Q Noodles', 'https://qnoodlesva.fronteats.com/'],
+        ['DOMA Korean Kitchen', 'https://domakoreankitchen.com/'],
+        ['TGSA Facebook 社團', 'https://www.facebook.com/groups/112326065453314'],
+      ],
     },
     {
       id: 'campus',
